@@ -16,3 +16,7 @@
 .cartText{
     font-size: 2rem;
 }
+
+li{
+    list-style: none;
+}
