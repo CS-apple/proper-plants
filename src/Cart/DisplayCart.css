@@ -1,0 +1,18 @@
+.change{
+    display:flex;
+    gap:8px;
+    align-content: center;
+    margin-top: 8px;
+}
+
+.change button{
+    flex: 0 0 40px;
+
+}
+
+.change p {
+    font-size: 1rem;
+}
+.cartText{
+    font-size: 2rem;
+}

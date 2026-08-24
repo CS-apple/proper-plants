@@ -1,6 +1,7 @@
 main{
     display:flex;
     gap: 16px;
+    width:80%;
 }
 
 section{
